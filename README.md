@@ -24,8 +24,8 @@ I've been coding for 6 years, with a strong focus on **privacy-first software, b
 
 ### 🛠 Currently Building
 
-* 🎙️ **[Scribe](https://github.com/bledny1099/Scribe)** — A 100% local, privacy-first AI voice dictation app for macOS. Converts chaos into structured Obsidian/Notion notes.
-* 🤖 **[dosimplebot.com](https://dosimplebot.com)** — An intelligent Telegram automation bot powered by Python & AI to simplify everyday routines.
+* 🎙️ **[Scribe](https://github.com/bledny1099/Scribe)** — A 100% local, privacy-first voice dictation app for macOS. Can save your speech directly to **Apple • Obsidian • Notion** notes.
+* 🤖 **[doSimple bot](https://dosimplebot.com)** — An intelligent Telegram automation bot powered by Python & AI to simplify everyday routines.
 
 ### <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Github-Dark.svg" width="22" height="22" valign="middle" alt="GitHub" /> GitHub Stats
 
