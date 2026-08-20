@@ -1,4 +1,4 @@
-# ⚡ Hello! I'm Alex
+## <img width="80" height="60" alt="giphy" src="https://github.com/user-attachments/assets/7aa86afe-11de-4ede-90d6-13e4f0303280"/> Hello! I'm Alex
 
 **Indie Hacker | Telegram Bots & Automation | Cybersecurity Enthusiast**  
 *"Building tools and automating the boring stuff."*
