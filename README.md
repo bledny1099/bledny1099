@@ -3,6 +3,8 @@
 **Indie Hacker | Telegram Bots & Automation | Cybersecurity Enthusiast**  
 *"Building tools and automating the boring stuff."*
 
+**Contact me:** nuance_robotic2t@icloud.com
+
 ---
 
 ### 💻 About Me
