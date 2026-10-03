@@ -11,6 +11,8 @@
 
 I've been coding for 6 years, with a strong focus on **privacy-first software, backend automation, and network security**. My current philosophy is building independent tools that solve real problems without relying on corporate clouds.
 
+All my projects are available on **[doSimple Lab](dosimple.app)** website.
+
 <p align="left">
   <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Swift-000000?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
