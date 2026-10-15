@@ -14,6 +14,7 @@ I've been coding for 6 years, with a strong focus on **privacy-first software, b
 All my projects are available on **[doSimple Lab](https://dosimple.app)** website.
 
 <p align="left">
+  <img src="https://img.shields.io/badge/Go-000000?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Swift-000000?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
   <img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
@@ -32,6 +33,7 @@ All my projects are available on **[doSimple Lab](https://dosimple.app)** websit
 ### 🛠 Currently Building
 
 * 🎙️ **[Scribe](https://github.com/bledny1099/Scribe)** — A 100% local, privacy-first voice dictation app for macOS. Can save your speech directly to **Apple • Obsidian • Notion** notes.
+* 📊 **[Beszel](https://github.com/bledny1099/beszel)** — Enhanced fork of Beszel with Security Radar, CVE tracking, customizable drag-and-drop dashboard, and ultra-low footprint Go agent.
 * 🤖 **[doSimple bot](https://dosimplebot.com)** — An intelligent Telegram automation bot powered by Python & AI to simplify everyday routines.
 
 ### <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Github-Dark.svg" width="22" height="22" valign="middle" alt="GitHub" /> GitHub Stats
